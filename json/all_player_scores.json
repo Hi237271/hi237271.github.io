@@ -4759,9 +4759,9 @@
     },
     {
         "player": "Patrick Johnson LB",
-        "score": 0,
-        "average": 0,
-        "week": -1
+        "score": 0.0,
+        "average": 0.0,
+        "week": 7
     },
     {
         "player": "Michael Carter RB",
