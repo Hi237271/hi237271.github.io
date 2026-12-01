@@ -70,10 +70,10 @@
             "team": "Maye Drake Good",
             "position": "QB"
         },
-        "NYG": {
+        "Cairo Santos": {
             "score": 0,
             "team": "Maye Drake Good",
-            "position": "DE"
+            "position": "K"
         }
     },
     "Mmm... Food": {
@@ -656,11 +656,6 @@
             "team": "Bad Piggies",
             "position": "K"
         },
-        "MarShawn Lloyd": {
-            "score": 0,
-            "team": "Bad Piggies",
-            "position": "RB"
-        },
         "Mark Andrews": {
             "score": 0,
             "team": "Bad Piggies",
@@ -690,6 +685,11 @@
             "score": 0,
             "team": "Bad Piggies",
             "position": "DE"
+        },
+        "Jacory Croskey-Merritt": {
+            "score": 0,
+            "team": "Bad Piggies",
+            "position": "RB"
         }
     },
     "Rumble Bees": {
