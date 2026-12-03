@@ -126,6 +126,12 @@
         "week": 5
     },
     {
+        "player": "Bobby Wagner LB",
+        "score": 0,
+        "average": 0,
+        "week": -1
+    },
+    {
         "player": "Kevin Zeitler OL",
         "score": 0,
         "average": 0,
@@ -1555,6 +1561,12 @@
     },
     {
         "player": "Isaiah Oliver DB",
+        "score": 0,
+        "average": 0,
+        "week": -1
+    },
+    {
+        "player": "Tyquan Lewis DL",
         "score": 0,
         "average": 0,
         "week": -1
@@ -5923,6 +5935,12 @@
     },
     {
         "player": "Brittain Brown RB",
+        "score": 0,
+        "average": 0,
+        "week": -1
+    },
+    {
+        "player": "Jesse Luketa LB",
         "score": 0,
         "average": 0,
         "week": -1
