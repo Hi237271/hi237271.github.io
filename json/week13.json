@@ -30,11 +30,6 @@
             "team": "Maye Drake Good",
             "position": "RB"
         },
-        "Cameron Dicker": {
-            "score": 0,
-            "team": "Maye Drake Good",
-            "position": "K"
-        },
         "PIT": {
             "score": 0,
             "team": "Maye Drake Good",
@@ -74,6 +69,11 @@
             "score": 0,
             "team": "Maye Drake Good",
             "position": "K"
+        },
+        "TB": {
+            "score": 0,
+            "team": "Maye Drake Good",
+            "position": "DE"
         }
     },
     "Mmm... Food": {
