@@ -594,11 +594,6 @@
             "team": "LJSSNC",
             "position": "QB"
         },
-        "Omar Cooper Jr.": {
-            "score": 0,
-            "team": "LJSSNC",
-            "position": "WR"
-        },
         "Jordan Mason": {
             "score": 0,
             "team": "LJSSNC",
@@ -613,6 +608,11 @@
             "score": 0,
             "team": "LJSSNC",
             "position": "DE"
+        },
+        "Deebo Samuel Sr.": {
+            "score": 0,
+            "team": "LJSSNC",
+            "position": "WR"
         }
     },
     "Bad Piggies": {
