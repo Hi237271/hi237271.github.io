@@ -1,7 +1,7 @@
 {
     "Maye Drake Good": {
         "Ja'Marr Chase": {
-            "score": 0,
+            "score": 29.2,
             "team": "Maye Drake Good",
             "position": "WR"
         },
@@ -16,7 +16,7 @@
             "position": "TE"
         },
         "Drake London": {
-            "score": 0,
+            "score": 22.8,
             "team": "Maye Drake Good",
             "position": "WR"
         },
@@ -26,7 +26,7 @@
             "position": "RB"
         },
         "Tony Pollard": {
-            "score": 0,
+            "score": 11.7,
             "team": "Maye Drake Good",
             "position": "RB"
         },
@@ -36,7 +36,7 @@
             "position": "DE"
         },
         "Matthew Golden": {
-            "score": 0,
+            "score": 25.6,
             "team": "Maye Drake Good",
             "position": "WR"
         },
@@ -56,17 +56,17 @@
             "position": "RB"
         },
         "Carnell Tate": {
-            "score": 0,
+            "score": 30.7,
             "team": "Maye Drake Good",
             "position": "WR"
         },
         "Joe Burrow": {
-            "score": 0,
+            "score": 10.24,
             "team": "Maye Drake Good",
             "position": "QB"
         },
         "Cairo Santos": {
-            "score": 0,
+            "score": 10.0,
             "team": "Maye Drake Good",
             "position": "K"
         },
@@ -98,7 +98,7 @@
             "position": "QB"
         },
         "Kyle Pitts": {
-            "score": 0,
+            "score": 7.4,
             "team": "Mmm... Food",
             "position": "TE"
         },
@@ -123,7 +123,7 @@
             "position": "RB"
         },
         "Kaelon Black": {
-            "score": 0,
+            "score": 4.1,
             "team": "Mmm... Food",
             "position": "RB"
         },
@@ -143,19 +143,19 @@
             "position": "RB"
         },
         "Travis Etienne": {
-            "score": 0,
+            "score": 13.4,
             "team": "Mmm... Food",
             "position": "RB"
         },
         "Evan McPherson": {
-            "score": 0,
+            "score": 4.0,
             "team": "Mmm... Food",
             "position": "K"
         }
     },
     "Washable Markers": {
         "Jahmyr Gibbs": {
-            "score": 0,
+            "score": 23.5,
             "team": "Washable Markers",
             "position": "RB"
         },
@@ -165,7 +165,7 @@
             "position": "WR"
         },
         "Chris Olave": {
-            "score": 0,
+            "score": 1.9,
             "team": "Washable Markers",
             "position": "WR"
         },
@@ -175,12 +175,12 @@
             "position": "RB"
         },
         "Emeka Egbuka": {
-            "score": 0,
+            "score": 10.7,
             "team": "Washable Markers",
             "position": "WR"
         },
         "Quinshon Judkins": {
-            "score": 0,
+            "score": 10.4,
             "team": "Washable Markers",
             "position": "RB"
         },
@@ -205,12 +205,12 @@
             "position": "TE"
         },
         "Mike Evans": {
-            "score": 0,
+            "score": 9.4,
             "team": "Washable Markers",
             "position": "WR"
         },
         "Trevor Lawrence": {
-            "score": 0,
+            "score": 10.56,
             "team": "Washable Markers",
             "position": "QB"
         },
@@ -225,7 +225,7 @@
             "position": "K"
         },
         "Chig Okonkwo": {
-            "score": 0,
+            "score": 3.2,
             "team": "Washable Markers",
             "position": "TE"
         }
@@ -262,7 +262,7 @@
             "position": "K"
         },
         "Josh Jacobs": {
-            "score": 0,
+            "score": 10.700000000000001,
             "team": "McPicklePounders",
             "position": "RB"
         },
@@ -287,7 +287,7 @@
             "position": "RB"
         },
         "Dylan Sampson": {
-            "score": 0,
+            "score": 10.1,
             "team": "McPicklePounders",
             "position": "RB"
         },
@@ -309,7 +309,7 @@
     },
     "Laser Llamas": {
         "Christian McCaffrey": {
-            "score": 0,
+            "score": 24.8,
             "team": "Laser Llamas",
             "position": "RB"
         },
@@ -319,7 +319,7 @@
             "position": "TE"
         },
         "Malik Nabers": {
-            "score": 0,
+            "score": 4.7,
             "team": "Laser Llamas",
             "position": "WR"
         },
@@ -329,17 +329,17 @@
             "position": "WR"
         },
         "D'Andre Swift": {
-            "score": 0,
+            "score": 3.5,
             "team": "Laser Llamas",
             "position": "RB"
         },
         "Rome Odunze": {
-            "score": 0,
+            "score": 29.9,
             "team": "Laser Llamas",
             "position": "WR"
         },
         "Caleb Williams": {
-            "score": 0,
+            "score": 21.16,
             "team": "Laser Llamas",
             "position": "QB"
         },
@@ -354,12 +354,12 @@
             "position": "DE"
         },
         "Kyle Monangai": {
-            "score": 0,
+            "score": 7.8,
             "team": "Laser Llamas",
             "position": "RB"
         },
         "Jake Bates": {
-            "score": 0,
+            "score": 8.0,
             "team": "Laser Llamas",
             "position": "K"
         },
@@ -374,7 +374,7 @@
             "position": "QB"
         },
         "Mike Gesicki": {
-            "score": 0,
+            "score": 2.2,
             "team": "Laser Llamas",
             "position": "TE"
         },
@@ -386,12 +386,12 @@
     },
     "Adebayo FC": {
         "Amon-Ra St. Brown": {
-            "score": 0,
+            "score": 12.100000000000001,
             "team": "Adebayo FC",
             "position": "WR"
         },
         "Omarion Hampton": {
-            "score": 0,
+            "score": 4.9,
             "team": "Adebayo FC",
             "position": "RB"
         },
@@ -411,22 +411,22 @@
             "position": "RB"
         },
         "Bucky Irving": {
-            "score": 0,
+            "score": 20.8,
             "team": "Adebayo FC",
             "position": "RB"
         },
         "Jared Goff": {
-            "score": 0,
+            "score": 15.32,
             "team": "Adebayo FC",
             "position": "QB"
         },
         "Isaiah Likely": {
-            "score": 0,
+            "score": 18.7,
             "team": "Adebayo FC",
             "position": "TE"
         },
         "Stefon Diggs": {
-            "score": 0,
+            "score": 6.0,
             "team": "Adebayo FC",
             "position": "WR"
         },
@@ -436,7 +436,7 @@
             "position": "QB"
         },
         "Cam Little": {
-            "score": 0,
+            "score": 2.0,
             "team": "Adebayo FC",
             "position": "K"
         },
@@ -456,14 +456,14 @@
             "position": "WR"
         },
         "DET": {
-            "score": 0,
+            "score": 9.0,
             "team": "Adebayo FC",
             "position": "DE"
         }
     },
     "Make Draye": {
         "Bijan Robinson": {
-            "score": 0,
+            "score": 15.2,
             "team": "Make Draye",
             "position": "RB"
         },
@@ -473,17 +473,17 @@
             "position": "RB"
         },
         "Ladd McConkey": {
-            "score": 0,
+            "score": 17.200000000000003,
             "team": "Make Draye",
             "position": "WR"
         },
         "Luther Burden III": {
-            "score": 0,
+            "score": 8.5,
             "team": "Make Draye",
             "position": "WR"
         },
         "George Kittle": {
-            "score": 0,
+            "score": 14.8,
             "team": "Make Draye",
             "position": "TE"
         },
@@ -498,7 +498,7 @@
             "position": "RB"
         },
         "KC Concepcion": {
-            "score": 0,
+            "score": 17.4,
             "team": "Make Draye",
             "position": "WR"
         },
@@ -508,17 +508,17 @@
             "position": "QB"
         },
         "CHI": {
-            "score": 0,
+            "score": 14.0,
             "team": "Make Draye",
             "position": "DE"
         },
         "Devaughn Vele": {
-            "score": 0,
+            "score": 12.0,
             "team": "Make Draye",
             "position": "WR"
         },
         "Christian Watson": {
-            "score": 0,
+            "score": 20.3,
             "team": "Make Draye",
             "position": "WR"
         },
@@ -545,7 +545,7 @@
             "position": "WR"
         },
         "Chase Brown": {
-            "score": 0,
+            "score": 10.3,
             "team": "LJSSNC",
             "position": "RB"
         },
@@ -560,7 +560,7 @@
             "position": "WR"
         },
         "Harold Fannin Jr.": {
-            "score": 0,
+            "score": 11.100000000000001,
             "team": "LJSSNC",
             "position": "TE"
         },
@@ -575,22 +575,22 @@
             "position": "K"
         },
         "Rachaad White": {
-            "score": 0,
+            "score": 0.0,
             "team": "LJSSNC",
             "position": "RB"
         },
         "Denzel Boston": {
-            "score": 0,
+            "score": 2.9000000000000004,
             "team": "LJSSNC",
             "position": "WR"
         },
         "Juwan Johnson": {
-            "score": 0,
+            "score": 1.3,
             "team": "LJSSNC",
             "position": "TE"
         },
         "Jayden Daniels": {
-            "score": 0,
+            "score": 0.4,
             "team": "LJSSNC",
             "position": "QB"
         },
@@ -600,7 +600,7 @@
             "position": "RB"
         },
         "Jordyn Tyson": {
-            "score": 0,
+            "score": 5.800000000000001,
             "team": "LJSSNC",
             "position": "WR"
         },
@@ -637,7 +637,7 @@
             "position": "WR"
         },
         "Sam LaPorta": {
-            "score": 0,
+            "score": 5.300000000000001,
             "team": "Bad Piggies",
             "position": "TE"
         },
@@ -647,7 +647,7 @@
             "position": "RB"
         },
         "Jameson Williams": {
-            "score": 0,
+            "score": 3.4000000000000004,
             "team": "Bad Piggies",
             "position": "WR"
         },
@@ -662,7 +662,7 @@
             "position": "TE"
         },
         "Jordan Love": {
-            "score": 0,
+            "score": 23.759999999999998,
             "team": "Bad Piggies",
             "position": "QB"
         },
@@ -672,7 +672,7 @@
             "position": "RB"
         },
         "Cam Ward": {
-            "score": 0,
+            "score": 26.099999999999998,
             "team": "Bad Piggies",
             "position": "QB"
         },
@@ -682,12 +682,12 @@
             "position": "K"
         },
         "JAX": {
-            "score": 0,
+            "score": 1.0,
             "team": "Bad Piggies",
             "position": "DE"
         },
         "Jacory Croskey-Merritt": {
-            "score": 0,
+            "score": 11.9,
             "team": "Bad Piggies",
             "position": "RB"
         }
@@ -714,7 +714,7 @@
             "position": "WR"
         },
         "Tucker Kraft": {
-            "score": 0,
+            "score": 3.7,
             "team": "Rumble Bees",
             "position": "TE"
         },
@@ -724,7 +724,7 @@
             "position": "RB"
         },
         "Brock Purdy": {
-            "score": 0,
+            "score": 29.32,
             "team": "Rumble Bees",
             "position": "QB"
         },
@@ -734,7 +734,7 @@
             "position": "WR"
         },
         "Eddy Pineiro": {
-            "score": 0,
+            "score": 8.0,
             "team": "Rumble Bees",
             "position": "K"
         },
