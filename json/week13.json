@@ -31,7 +31,7 @@
             "position": "RB"
         },
         "PIT": {
-            "score": 0,
+            "score": 7.0,
             "team": "Maye Drake Good",
             "position": "DE"
         },
@@ -108,7 +108,7 @@
             "position": "WR"
         },
         "HOU": {
-            "score": 0,
+            "score": 6.0,
             "team": "Mmm... Food",
             "position": "DE"
         },
@@ -118,7 +118,7 @@
             "position": "RB"
         },
         "Rico Dowdle": {
-            "score": 0,
+            "score": 0.29999999999999993,
             "team": "Mmm... Food",
             "position": "RB"
         },
@@ -160,7 +160,7 @@
             "position": "RB"
         },
         "Nico Collins": {
-            "score": 0,
+            "score": 4.5,
             "team": "Washable Markers",
             "position": "WR"
         },
@@ -190,7 +190,7 @@
             "position": "QB"
         },
         "Jaylen Warren": {
-            "score": 0,
+            "score": 11.700000000000001,
             "team": "Washable Markers",
             "position": "RB"
         },
@@ -292,7 +292,7 @@
             "position": "RB"
         },
         "C.J. Stroud": {
-            "score": 0,
+            "score": 11.82,
             "team": "McPicklePounders",
             "position": "QB"
         },
@@ -302,7 +302,7 @@
             "position": "RB"
         },
         "Tank Dell": {
-            "score": 0,
+            "score": 6.5,
             "team": "McPicklePounders",
             "position": "WR"
         }
@@ -570,7 +570,7 @@
             "position": "DE"
         },
         "Ka'imi Fairbairn": {
-            "score": 0,
+            "score": 4.0,
             "team": "LJSSNC",
             "position": "K"
         },
@@ -642,7 +642,7 @@
             "position": "TE"
         },
         "David Montgomery": {
-            "score": 0,
+            "score": 7.9,
             "team": "Bad Piggies",
             "position": "RB"
         },
@@ -729,7 +729,7 @@
             "position": "QB"
         },
         "DK Metcalf": {
-            "score": 0,
+            "score": 9.9,
             "team": "Rumble Bees",
             "position": "WR"
         },
