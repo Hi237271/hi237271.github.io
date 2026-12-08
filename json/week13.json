@@ -41,7 +41,7 @@
             "position": "WR"
         },
         "Dak Prescott": {
-            "score": 0,
+            "score": 7.8199999999999985,
             "team": "Maye Drake Good",
             "position": "QB"
         },
@@ -71,7 +71,7 @@
             "position": "K"
         },
         "Zach Charbonnet": {
-            "score": 0,
+            "score": 26.5,
             "team": "Maye Drake Good",
             "position": "RB"
         }
@@ -242,7 +242,7 @@
             "position": "WR"
         },
         "Javonte Williams": {
-            "score": 0,
+            "score": 7.6000000000000005,
             "team": "McPicklePounders",
             "position": "RB"
         },
@@ -257,7 +257,7 @@
             "position": "TE"
         },
         "Brandon Aubrey": {
-            "score": 0,
+            "score": 4.0,
             "team": "McPicklePounders",
             "position": "K"
         },
@@ -540,7 +540,7 @@
     },
     "LJSSNC": {
         "Jaxon Smith-Njigba": {
-            "score": 0,
+            "score": 5.2,
             "team": "LJSSNC",
             "position": "WR"
         },
@@ -565,7 +565,7 @@
             "position": "TE"
         },
         "SEA": {
-            "score": 0,
+            "score": 12.0,
             "team": "LJSSNC",
             "position": "DE"
         },
@@ -622,7 +622,7 @@
             "position": "RB"
         },
         "George Pickens": {
-            "score": 0,
+            "score": 5.300000000000001,
             "team": "Bad Piggies",
             "position": "WR"
         },
@@ -652,7 +652,7 @@
             "position": "WR"
         },
         "Jason Myers": {
-            "score": 0,
+            "score": 12.0,
             "team": "Bad Piggies",
             "position": "K"
         },
@@ -694,7 +694,7 @@
     },
     "Rumble Bees": {
         "CeeDee Lamb": {
-            "score": 0,
+            "score": 20.9,
             "team": "Rumble Bees",
             "position": "WR"
         },
@@ -759,7 +759,7 @@
             "position": "RB"
         },
         "Sam Darnold": {
-            "score": 0,
+            "score": 6.28,
             "team": "Rumble Bees",
             "position": "QB"
         },
