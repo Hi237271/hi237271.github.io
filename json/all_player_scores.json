@@ -18349,9 +18349,9 @@
     },
     {
         "player": "Riley Wilson LB",
-        "score": 0.0,
-        "average": 0.0,
-        "week": 13
+        "score": 0,
+        "average": 0,
+        "week": -1
     },
     {
         "player": "Drew Allar QB",
