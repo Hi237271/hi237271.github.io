@@ -132,6 +132,12 @@
         "week": -1
     },
     {
+        "player": "Kelvin Beachum OL",
+        "score": 0,
+        "average": 0,
+        "week": -1
+    },
+    {
         "player": "Kevin Zeitler OL",
         "score": 0,
         "average": 0,
@@ -187,6 +193,12 @@
     },
     {
         "player": "Kyle Juszczyk RB",
+        "score": 0,
+        "average": 0,
+        "week": -1
+    },
+    {
+        "player": "Chris Hubbard OL",
         "score": 0,
         "average": 0,
         "week": -1
@@ -1252,6 +1264,12 @@
         "score": 1.6,
         "average": 1.4666666666666668,
         "week": 12
+    },
+    {
+        "player": "Joe Mixon RB",
+        "score": 0,
+        "average": 0,
+        "week": -1
     },
     {
         "player": "Ethan Pocic OL",
@@ -6642,6 +6660,12 @@
         "week": -1
     },
     {
+        "player": "Tariq Castro-Fields DB",
+        "score": 0,
+        "average": 0,
+        "week": -1
+    },
+    {
         "player": "Brock Purdy QB",
         "score": 29.32,
         "average": 23.134545454545453,
@@ -11608,6 +11632,12 @@
         "score": 1.7000000000000002,
         "average": 1.7000000000000002,
         "week": 13
+    },
+    {
+        "player": "Tyrone Broden WR",
+        "score": 0,
+        "average": 0,
+        "week": -1
     },
     {
         "player": "Seth Coleman-Lyles DL",
