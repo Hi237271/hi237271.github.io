@@ -1384,7 +1384,20 @@
       "date": "12/3/2026, 06:57:28 PM",
       "week": 13
     },
-    0,
+    {
+      "team-name": "LJSSNC",
+      "RB1": "Chase Brown",
+      "RB2": "Jordan Mason",
+      "WR1": "Jaxon Smith-Njigba",
+      "WR2": "Denzel Boston",
+      "Flex1": "Omar Cooper Jr.",
+      "QB1": "Jayden Daniels",
+      "DE1": "SEA",
+      "K1": "Ka'imi Fairbairn",
+      "TE1": "Harold Fannin Jr.",
+      "date": "12/10/2026, 07:07:41 PM",
+      "week": 14
+    },
     0,
     0,
     0,
