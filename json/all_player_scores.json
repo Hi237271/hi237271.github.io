@@ -1177,9 +1177,9 @@
     },
     {
         "player": "Jonnu Smith TE",
-        "score": 1.9,
-        "average": 3.85,
-        "week": 7
+        "score": 0.0,
+        "average": 3.08,
+        "week": 14
     },
     {
         "player": "Davon Godchaux DL",
@@ -1987,9 +1987,9 @@
     },
     {
         "player": "DJ Moore WR",
-        "score": 7.5,
-        "average": 11.3,
-        "week": 13
+        "score": 20.0,
+        "average": 12.090909090909092,
+        "week": 14
     },
     {
         "player": "Harold Landry III LB",
@@ -2059,9 +2059,9 @@
     },
     {
         "player": "Josh Allen QB",
-        "score": 21.68,
-        "average": 21.7,
-        "week": 13
+        "score": 35.14,
+        "average": 22.733846153846155,
+        "week": 14
     },
     {
         "player": "Dante Pettis WR",
@@ -2265,7 +2265,7 @@
         "player": "Keisean Nixon DB",
         "score": 0.0,
         "average": 0.0,
-        "week": 13
+        "week": 14
     },
     {
         "player": "Mecole Hardman WR",
@@ -2641,9 +2641,9 @@
     },
     {
         "player": "Greg Dortch WR",
-        "score": 0.7000000000000001,
-        "average": 0.05833333333333334,
-        "week": 13
+        "score": 0.0,
+        "average": 0.05384615384615385,
+        "week": 14
     },
     {
         "player": "Devin Bush LB",
@@ -2665,9 +2665,9 @@
     },
     {
         "player": "Ty Johnson RB",
-        "score": 2.7,
-        "average": 5.91,
-        "week": 13
+        "score": 1.1,
+        "average": 5.472727272727273,
+        "week": 14
     },
     {
         "player": "Tom Kennedy WR",
@@ -2899,9 +2899,9 @@
     },
     {
         "player": "Dawson Knox TE",
-        "score": 3.0,
-        "average": 3.0583333333333336,
-        "week": 13
+        "score": 2.6,
+        "average": 3.023076923076923,
+        "week": 14
     },
     {
         "player": "Clelin Ferrell DL",
@@ -2929,9 +2929,9 @@
     },
     {
         "player": "Josh Jacobs RB",
-        "score": 10.700000000000001,
-        "average": 13.625,
-        "week": 13
+        "score": 18.1,
+        "average": 14.520000000000001,
+        "week": 14
     },
     {
         "player": "Dalton Risner OL",
@@ -3087,7 +3087,7 @@
         "player": "Michael Hoecht LB",
         "score": 0.0,
         "average": 0.0,
-        "week": 13
+        "week": 14
     },
     {
         "player": "Christian Rozeboom LB",
@@ -3253,9 +3253,9 @@
     },
     {
         "player": "Tyler Bass K",
-        "score": 7.0,
-        "average": 11.0,
-        "week": 13
+        "score": 2.0,
+        "average": 10.307692307692308,
+        "week": 14
     },
     {
         "player": "Isaiah Hodgins WR",
@@ -3475,9 +3475,9 @@
     },
     {
         "player": "Jordan Love QB",
-        "score": 23.759999999999998,
-        "average": 19.01666666666667,
-        "week": 13
+        "score": 29.28,
+        "average": 19.806153846153848,
+        "week": 14
     },
     {
         "player": "AJ Dillon RB",
@@ -4371,7 +4371,7 @@
         "player": "Nick Niemann LB",
         "score": 0.0,
         "average": 0.0,
-        "week": 13
+        "week": 14
     },
     {
         "player": "Stone Forsythe OL",
@@ -4389,7 +4389,7 @@
         "player": "Isaiah McDuffie LB",
         "score": 0.0,
         "average": 0.0,
-        "week": 13
+        "week": 14
     },
     {
         "player": "Trey Smith OL",
@@ -4851,7 +4851,7 @@
         "player": "Micah Parsons LB",
         "score": 0.0,
         "average": 0.0,
-        "week": 13
+        "week": 14
     },
     {
         "player": "Zaven Collins LB",
@@ -5311,9 +5311,9 @@
     },
     {
         "player": "Bo Melton WR",
-        "score": 8.5,
-        "average": 1.7666666666666666,
-        "week": 13
+        "score": 2.5,
+        "average": 1.823076923076923,
+        "week": 14
     },
     {
         "player": "Chris Paul OL",
@@ -5629,9 +5629,9 @@
     },
     {
         "player": "James Cook RB",
-        "score": 14.3,
-        "average": 18.425,
-        "week": 13
+        "score": 26.700000000000003,
+        "average": 19.06153846153846,
+        "week": 14
     },
     {
         "player": "Nik Bonitto LB",
@@ -5667,7 +5667,7 @@
         "player": "Terrel Bernard LB",
         "score": 0.0,
         "average": 0.0,
-        "week": 13
+        "week": 14
     },
     {
         "player": "Dylan Parham OL",
@@ -5701,9 +5701,9 @@
     },
     {
         "player": "Khalil Shakir WR",
-        "score": 20.0,
-        "average": 10.441666666666668,
-        "week": 13
+        "score": 21.3,
+        "average": 11.276923076923076,
+        "week": 14
     },
     {
         "player": "Thomas Booker DL",
@@ -6225,7 +6225,7 @@
         "player": "Daniel Whelan P",
         "score": 0.0,
         "average": 0.0,
-        "week": 13
+        "week": 14
     },
     {
         "player": "Darrell Baker Jr. DB",
@@ -6943,9 +6943,9 @@
     },
     {
         "player": "Christian Watson WR",
-        "score": 20.3,
-        "average": 18.366666666666667,
-        "week": 13
+        "score": 16.8,
+        "average": 18.24615384615385,
+        "week": 14
     },
     {
         "player": "Roger McCreary DB",
@@ -7215,7 +7215,7 @@
         "player": "Carrington Valentine DB",
         "score": 0.0,
         "average": 0.0,
-        "week": 10
+        "week": 14
     },
     {
         "player": "Lew Nichols III RB",
@@ -7539,7 +7539,7 @@
         "player": "Dorian Williams LB",
         "score": 0.0,
         "average": 0.0,
-        "week": 13
+        "week": 14
     },
     {
         "player": "Darnell Washington TE",
@@ -8035,9 +8035,9 @@
     },
     {
         "player": "Tyrell Shavers WR",
-        "score": 2.0,
-        "average": 0.6666666666666666,
-        "week": 13
+        "score": 8.0,
+        "average": 2.5,
+        "week": 14
     },
     {
         "player": "Ethan Bonner DB",
@@ -8047,9 +8047,9 @@
     },
     {
         "player": "Chris Brooks RB",
-        "score": 4.6000000000000005,
-        "average": 3.5571428571428574,
-        "week": 13
+        "score": 4.8,
+        "average": 3.7125000000000004,
+        "week": 14
     },
     {
         "player": "Garrett Nelson LB",
@@ -8461,9 +8461,9 @@
     },
     {
         "player": "Dalton Kincaid TE",
-        "score": 14.100000000000001,
-        "average": 10.00909090909091,
-        "week": 13
+        "score": 7.800000000000001,
+        "average": 9.825000000000001,
+        "week": 14
     },
     {
         "player": "Anton Harrison OL",
@@ -8611,9 +8611,9 @@
     },
     {
         "player": "Tucker Kraft TE",
-        "score": 3.7,
-        "average": 8.366666666666667,
-        "week": 13
+        "score": 8.7,
+        "average": 8.392307692307693,
+        "week": 14
     },
     {
         "player": "Josh Downs WR",
@@ -8955,7 +8955,7 @@
         "player": "Lukas Van Ness LB",
         "score": 0.0,
         "average": 0.0,
-        "week": 13
+        "week": 14
     },
     {
         "player": "Byron Young LB",
@@ -10659,7 +10659,7 @@
         "player": "Joe Andreessen LB",
         "score": 0.0,
         "average": 0.0,
-        "week": 11
+        "week": 14
     },
     {
         "player": "Elijah Chatman DL",
@@ -10809,7 +10809,7 @@
         "player": "Ty'Ron Hopper LB",
         "score": 0.0,
         "average": 0.0,
-        "week": 13
+        "week": 14
     },
     {
         "player": "Evan Williams DB",
@@ -11131,9 +11131,9 @@
     },
     {
         "player": "Ray Davis RB",
-        "score": 0.0,
-        "average": 1.3363636363636364,
-        "week": 13
+        "score": 0.6000000000000001,
+        "average": 1.2750000000000001,
+        "week": 14
     },
     {
         "player": "Sedrick Van Pran-Granger OL",
@@ -11157,7 +11157,7 @@
         "player": "Javon Solomon LB",
         "score": 0.0,
         "average": 0.0,
-        "week": 13
+        "week": 14
     },
     {
         "player": "Malik Washington WR",
@@ -11257,9 +11257,9 @@
     },
     {
         "player": "Keon Coleman WR",
-        "score": 0.0,
-        "average": 7.0181818181818185,
-        "week": 12
+        "score": 2.5,
+        "average": 6.641666666666667,
+        "week": 14
     },
     {
         "player": "Chris Braswell LB",
@@ -11473,9 +11473,9 @@
     },
     {
         "player": "Savion Williams WR",
-        "score": 3.1,
-        "average": 6.171428571428572,
-        "week": 13
+        "score": 9.200000000000001,
+        "average": 6.550000000000001,
+        "week": 14
     },
     {
         "player": "Barryn Sorrell LB",
@@ -12961,9 +12961,9 @@
     },
     {
         "player": "Coleman Owen WR",
-        "score": 0.0,
-        "average": -0.5,
-        "week": 9
+        "score": 3.3000000000000003,
+        "average": 0.26000000000000006,
+        "week": 14
     },
     {
         "player": "Trey Washington DB",
@@ -12992,8 +12992,8 @@
     {
         "player": "Keleki Latu TE",
         "score": 0.0,
-        "average": 1.35,
-        "week": 13
+        "average": 1.2272727272727273,
+        "week": 14
     },
     {
         "player": "Wande Owens DB",
@@ -13855,9 +13855,9 @@
     },
     {
         "player": "Mark Redman TE",
-        "score": -0.5,
-        "average": 1.4666666666666668,
-        "week": 10
+        "score": 2.2,
+        "average": 1.6500000000000001,
+        "week": 14
     },
     {
         "player": "Nate Valcarcel DB",
@@ -14131,9 +14131,9 @@
     },
     {
         "player": "Matthew Golden WR",
-        "score": 25.6,
-        "average": 17.2,
-        "week": 13
+        "score": 25.4,
+        "average": 17.83076923076923,
+        "week": 14
     },
     {
         "player": "Shedeur Sanders QB",
@@ -14851,9 +14851,9 @@
     },
     {
         "player": "Trey Smack K",
-        "score": 18.0,
-        "average": 8.5,
-        "week": 13
+        "score": 6.0,
+        "average": 8.307692307692308,
+        "week": 14
     },
     {
         "player": "Anthony Smith WR",
@@ -15098,8 +15098,8 @@
     {
         "player": "J. Michael Sturdivant WR",
         "score": 0.0,
-        "average": 1.5909090909090908,
-        "week": 13
+        "average": 1.4583333333333333,
+        "week": 14
     },
     {
         "player": "Dillon Wade OL",
@@ -15573,7 +15573,7 @@
         "player": "TJ Parker LB",
         "score": 0.0,
         "average": 0.0,
-        "week": 13
+        "week": 14
     },
     {
         "player": "Denzel Boston WR",
@@ -16112,8 +16112,8 @@
     {
         "player": "Tommy Doman Jr. P",
         "score": 0.0,
-        "average": 0.09999999999999999,
-        "week": 13
+        "average": 0.0923076923076923,
+        "week": 14
     },
     {
         "player": "Parker Hughes LB",
@@ -17745,7 +17745,7 @@
         "player": "Kaleb Elarms-Orr LB",
         "score": 0.0,
         "average": 0.0,
-        "week": 13
+        "week": 14
     },
     {
         "player": "Keith Abney II DB",
@@ -18619,9 +18619,9 @@
     },
     {
         "player": "BUF DE",
-        "score": 0,
+        "score": -4.0,
         "average": 6.153846153846154,
-        "week": 13
+        "week": 14
     },
     {
         "player": "CAR DE",
@@ -18667,9 +18667,9 @@
     },
     {
         "player": "GB DE",
-        "score": 0,
+        "score": 0.0,
         "average": 6.615384615384615,
-        "week": 13
+        "week": 14
     },
     {
         "player": "HOU DE",
