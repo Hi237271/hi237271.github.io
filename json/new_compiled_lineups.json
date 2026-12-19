@@ -897,7 +897,20 @@
       "date": "12/10/2026, 06:56:47 PM",
       "week": 14
     },
-    0,
+    {
+      "team-name": "Laser Llamas",
+      "RB1": "Christian McCaffrey",
+      "RB2": "D'Andre Swift",
+      "WR1": "Malik Nabers",
+      "WR2": "Tee Higgins",
+      "Flex1": "Rome Odunze",
+      "QB1": "Caleb Williams",
+      "DE1": "DEN",
+      "K1": "Jake Bates",
+      "TE1": "Brock Bowers",
+      "date": "12/17/2026, 07:43:26 PM",
+      "week": 15
+    },
     0,
     0,
     0
