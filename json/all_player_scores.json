@@ -1404,6 +1404,12 @@
         "week": -1
     },
     {
+        "player": "Mike Badgley K",
+        "score": 0,
+        "average": 0,
+        "week": -1
+    },
+    {
         "player": "George Odum DB",
         "score": 0.0,
         "average": 0.0,
@@ -10309,6 +10315,12 @@
     },
     {
         "player": "Kyler Baugh DL",
+        "score": 0,
+        "average": 0,
+        "week": -1
+    },
+    {
+        "player": "Matthew Hayball P",
         "score": 0,
         "average": 0,
         "week": -1
