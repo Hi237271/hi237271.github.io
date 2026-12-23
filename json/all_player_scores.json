@@ -2196,6 +2196,12 @@
         "week": -1
     },
     {
+        "player": "Olisaemeka Udoh OL",
+        "score": 0,
+        "average": 0,
+        "week": -1
+    },
+    {
         "player": "Quinton Bell DL",
         "score": 0,
         "average": 0,
@@ -4687,6 +4693,12 @@
     },
     {
         "player": "Penei Sewell OL",
+        "score": 0,
+        "average": 0,
+        "week": -1
+    },
+    {
+        "player": "Jay Tufele DL",
         "score": 0,
         "average": 0,
         "week": -1
@@ -10087,6 +10099,12 @@
     },
     {
         "player": "Storm Duck DB",
+        "score": 0,
+        "average": 0,
+        "week": -1
+    },
+    {
+        "player": "Isaiah Johnson DB",
         "score": 0,
         "average": 0,
         "week": -1
