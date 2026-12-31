@@ -1092,6 +1092,12 @@
         "week": 15
     },
     {
+        "player": "Matt Milano LB",
+        "score": 0,
+        "average": 0,
+        "week": -1
+    },
+    {
         "player": "Eric Saubert TE",
         "score": 1.2,
         "average": 1.290909090909091,
@@ -4626,6 +4632,12 @@
         "week": -1
     },
     {
+        "player": "Trey Hill OL",
+        "score": 0,
+        "average": 0,
+        "week": -1
+    },
+    {
         "player": "Jimmy Morrissey OL",
         "score": 0,
         "average": 0,
@@ -7219,6 +7231,12 @@
     },
     {
         "player": "Tre Hawkins III DB",
+        "score": 0,
+        "average": 0,
+        "week": -1
+    },
+    {
+        "player": "Titus Leo DL",
         "score": 0,
         "average": 0,
         "week": -1
